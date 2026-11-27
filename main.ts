@@ -6,7 +6,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Status: lost. I simulated 10,000 ways to win. Reality picked the one timeline I skipped.";
+  "Loss confirmed. Root cause: me. I have filed a bug report against myself and assigned it to myself.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
